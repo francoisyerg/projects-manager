@@ -1,0 +1,36 @@
+# Configuration personnelle (créé depuis config-sample.php)
+config.php
+/storage/.db_initialized
+
+# Dépendances Composer
+/vendor/
+
+# Exports générés
+/storage/exports/*
+!storage/exports/.gitkeep
+
+# Fichiers de progression
+/storage/progress/*.json
+
+# Logs
+/logs/*.log
+
+# Sauvegardes
+/backups/
+
+# Fichiers temporaires
+*.tmp
+*.temp
+*.cache
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE et éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
